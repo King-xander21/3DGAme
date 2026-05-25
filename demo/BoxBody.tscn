@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://b2ugce31lk8r5"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_vplch"]
+friction = 0.5
+bounce = 0.7
+
+[sub_resource type="BoxMesh" id="BoxMesh_vplch"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_p82qh"]
+
+[node name="Node3D" type="Node3D" unique_id=688654774]
+
+[node name="RigidBody3D" type="RigidBody3D" parent="." unique_id=1154534674]
+physics_material_override = SubResource("PhysicsMaterial_vplch")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="RigidBody3D" unique_id=2075724783]
+mesh = SubResource("BoxMesh_vplch")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D" unique_id=440387766]
+transform = Transform3D(1.02, 0, 0, 0, 1.02, 0, 0, 0, 1.02, 0, 0, 0)
+shape = SubResource("BoxShape3D_p82qh")

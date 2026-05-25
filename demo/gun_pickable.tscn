@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bq838ce5r0crt"]
+
+[ext_resource type="PackedScene" uid="uid://2ijgwfvitj75" path="res://Gun.tscn" id="1_x8mlv"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_x8mlv"]
+
+[node name="GunPickable" type="GunPickable" unique_id=731009056]
+model_scene = ExtResource("1_x8mlv")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1327399159]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1358350758]
+transform = Transform3D(2.25, 0, 0, 0, 2.25, 0, 0, 0, 2.25, 0, 0, 0)
+shape = SubResource("SphereShape3D_x8mlv")
+
+[node name="Muzzle" type="Marker3D" parent="." unique_id=102530984]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.435, 0, 0)

@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://beuh8rl2g4s3s"]
+
+[ext_resource type="PackedScene" uid="uid://t25mqormju3p" path="res://player.tscn" id="1_drml3"]
+[ext_resource type="Texture2D" uid="uid://dgr2v2s3dr2xx" path="res://TExture/asphalt.png" id="2_rjb6r"]
+[ext_resource type="PackedScene" uid="uid://bea2d1e6pdmg0" path="res://Pickable_Sword.tscn" id="3_rjb6r"]
+[ext_resource type="PackedScene" uid="uid://bq838ce5r0crt" path="res://gun_pickable.tscn" id="4_d3xwa"]
+[ext_resource type="PackedScene" uid="uid://b2ugce31lk8r5" path="res://BoxBody.tscn" id="5_2mcl5"]
+[ext_resource type="Texture2D" uid="uid://cs6fngyna72jh" path="res://TExture/wall-brick-antique-structure-texture-background-concept.jpg" id="6_507ey"]
+[ext_resource type="PackedScene" uid="uid://uuyvkv5vkoki" path="res://enemy.tscn" id="7_0okxu"]
+
+[sub_resource type="Environment" id="Environment_drml3"]
+sdfgi_enabled = true
+sdfgi_use_occlusion = true
+
+[sub_resource type="CameraAttributesPhysical" id="CameraAttributesPhysical_32lcs"]
+
+[sub_resource type="Compositor" id="Compositor_rjb6r"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_32lcs"]
+albedo_texture = ExtResource("2_rjb6r")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0okxu"]
+albedo_texture = ExtResource("6_507ey")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tlxj8"]
+albedo_texture = ExtResource("6_507ey")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ll4sy"]
+albedo_texture = ExtResource("6_507ey")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_845ei"]
+albedo_texture = ExtResource("6_507ey")
+
+[node name="Node3D" type="Node3D" unique_id=1262011945]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1024052311]
+environment = SubResource("Environment_drml3")
+camera_attributes = SubResource("CameraAttributesPhysical_32lcs")
+compositor = SubResource("Compositor_rjb6r")
+
+[node name="Floor" type="CSGBox3D" parent="." unique_id=1740124374]
+transform = Transform3D(146.88934, 0, 0, 0, 1, 0, 0, 0, 76.418205, 0.04005432, 0.04088974, 0.030898094)
+material_override = SubResource("StandardMaterial3D_32lcs")
+use_collision = true
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=2119259958]
+transform = Transform3D(9.482969, 0, 0, 0, 4.2150297, 0, 0, 0, 5.4931827, 0, 2.6744227, 0)
+use_collision = true
+
+[node name="Player" parent="." unique_id=1125065443 instance=ExtResource("1_drml3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.21333218, 4.7492776, 0.033171654)
+
+[node name="PickableNode" parent="." unique_id=770588075 instance=ExtResource("3_rjb6r")]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, -30.408916, 1.0500236, 9.898441)
+
+[node name="GunPickable" parent="." unique_id=731009056 instance=ExtResource("4_d3xwa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8312008, 5.2891297, -0.9355073)
+
+[node name="Node3D" parent="." unique_id=688654774 instance=ExtResource("5_2mcl5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 28.056644, -7.644648)
+
+[node name="Wall1" type="CSGBox3D" parent="." unique_id=88745912]
+transform = Transform3D(-3.3403364e-06, -146.889, 0, 76.41799, -6.4207225e-06, 0, 0, 0, 1, -1.6518243e-06, 38.826004, 38.6693)
+material_override = SubResource("StandardMaterial3D_0okxu")
+use_collision = true
+
+[node name="Wall2" type="CSGBox3D" parent="." unique_id=842134043]
+transform = Transform3D(-3.340337e-06, -146.88899, 0, 76.418, -6.420722e-06, 0, 0, 0, 1, -1.1447261e-06, 38.1554, -39.083824)
+material_override = SubResource("StandardMaterial3D_tlxj8")
+use_collision = true
+
+[node name="Wall3" type="CSGBox3D" parent="." unique_id=1011578774]
+transform = Transform3D(0.89892465, 0, -0.9999308, 0, 77.903, 0, 76.41271, 0, 0.011763258, 71.106606, 39.051723, 0)
+material_override = SubResource("StandardMaterial3D_ll4sy")
+use_collision = true
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=32997859]
+transform = Transform3D(-3.340337e-06, 0, 1, 0, 77.903, 0, -76.418, 0, -4.371139e-08, -72.56876, 39.486237, 0)
+material_override = SubResource("StandardMaterial3D_845ei")
+use_collision = true
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=986268859]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 13.410894, 0)
+visible = false
+light_energy = 1.503
+light_indirect_energy = 16.0
+shadow_enabled = true
+
+[node name="Enemy3" parent="." unique_id=1043574166 instance=ExtResource("7_0okxu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.859219, 4.5738177, -5.693552)

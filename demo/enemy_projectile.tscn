@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dhb1kncggrjd4"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_qfdvx"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_ff34o"]
+
+[node name="EnemyProjectile" type="EnemyProjectile" unique_id=873919664]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=876004739]
+transform = Transform3D(0.715, 0, 0, 0, 0.715, 0, 0, 0, 0.715, 0, 0, 0)
+mesh = SubResource("SphereMesh_qfdvx")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2107095469]
+shape = SubResource("SphereShape3D_ff34o")

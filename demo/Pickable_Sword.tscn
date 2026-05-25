@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bea2d1e6pdmg0"]
+
+[ext_resource type="PackedScene" uid="uid://bycglm6j7xu25" path="res://CyberKatana.tscn" id="1_2bt18"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_2bt18"]
+
+[node name="PickableNode" type="PickableNode" unique_id=770588075]
+model_scene = ExtResource("1_2bt18")
+transform = Transform3D(1.35, 0, 0, 0, 1.35, 0, 0, 0, 1.35, 0, 0, 0)
+
+[node name="Area3D" type="Area3D" parent="." unique_id=676080130]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1397447169]
+transform = Transform3D(2.97, 0, 0, 0, 2.97, 0, 0, 0, 2.97, 0, 0, 0)
+shape = SubResource("SphereShape3D_2bt18")

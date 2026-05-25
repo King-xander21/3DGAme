@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dtt8mt2tliswy"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1741364704]
+
+[node name="Crosshair" type="Crosshair" parent="." unique_id=1753322663]
+color = Color(1, 0.089999974, 0.089999974, 0.9019608)
+custom_minimum_size = Vector2(64, 64)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2

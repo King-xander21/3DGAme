@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bycglm6j7xu25"]
+
+[ext_resource type="PackedScene" uid="uid://cf51il6to5msj" path="res://Mesh/red-cyber-katana/source/red cyber katana.fbx" id="1_88d8u"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_88d8u"]
+
+[node name="Node3D" type="Node3D" unique_id=669799191]
+
+[node name="red cyber katana" parent="." unique_id=1418907920 instance=ExtResource("1_88d8u")]
+transform = Transform3D(0.66, 0, 0, 0, -0.66, 5.7699033e-08, 0, -5.7699033e-08, -0.66, 0.63765776, 0, 0)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="red cyber katana/red katana" parent_id_path=PackedInt32Array(1418907920, 1811522971) index="0" unique_id=507376368]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.011336684, 0, 0)
+light_color = Color(1, 0, 0, 1)
+light_energy = 8.791
+light_size = 1.04
+light_specular = 15.579
+omni_range = 1.0
+
+[node name="Area3D" type="Area3D" parent="." unique_id=591727804]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1969549495]
+transform = Transform3D(2.77, 0, 0, 0, 0.175, 0, 0, 0, 0.175, 1.025, 0, 0)
+shape = SubResource("BoxShape3D_88d8u")
+
+[editable path="red cyber katana"]

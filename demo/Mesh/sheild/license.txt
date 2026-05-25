@@ -1,0 +1,11 @@
+Model Information:
+* title:	Sheild
+* source:	https://sketchfab.com/3d-models/sheild-89a1b8233fbc4539af1c34bfea6592da
+* author:	Sirenko (https://sketchfab.com/sirenko)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Sheild" (https://sketchfab.com/3d-models/sheild-89a1b8233fbc4539af1c34bfea6592da) by Sirenko (https://sketchfab.com/sirenko) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

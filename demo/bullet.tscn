@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://b1lih5xhl2ifm"]
+
+[ext_resource type="PackedScene" uid="uid://bonwj1dg2845m" path="res://Mesh/bullet_9_mm/scene.gltf" id="1_v7oki"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_v8qja"]
+height = 1.871582
+
+[node name="Bullet" type="Bullet" unique_id=146418060]
+speed = 150.0
+damage = 50.465
+transform = Transform3D(-1, 0, 1.509958e-07, 0, 1, 0, -1.509958e-07, 0, -1, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2094451278]
+transform = Transform3D(-1.7484556e-08, 0.4, 0, -0.4, -1.7484556e-08, 0, 0, 0, 0.4, -0.013, 0, 0)
+shape = SubResource("CapsuleShape3D_v8qja")
+
+[node name="Sketchfab_Scene" parent="." unique_id=2145534310 instance=ExtResource("1_v7oki")]
+transform = Transform3D(0.04, 0, 0, 0, 0.04, 0, 0, 0, 0.04, 0, 0, 0)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1273746268]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.055948555, 0, 0)
+light_color = Color(0.706094, 0.20309037, 0, 1)
+light_energy = 5.188
+light_size = 0.59
+omni_range = 5.698

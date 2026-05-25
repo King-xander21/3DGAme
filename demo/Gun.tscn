@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://2ijgwfvitj75"]
+
+[ext_resource type="PackedScene" uid="uid://dljp3cx3wa15j" path="res://Mesh/walther_p88_gun/scene.gltf" id="1_jpqjm"]
+
+[node name="Node3D" type="Node3D" unique_id=314850068]
+transform = Transform3D(0.245, 0, 0, 0, 0.245, 0, 0, 0, 0.245, 0, 0, 0)
+
+[node name="Sketchfab_Scene" parent="." unique_id=619777211 instance=ExtResource("1_jpqjm")]
+transform = Transform3D(0.03, 0, 0, 0, 0.03, 0, 0, 0, 0.03, 0, -0.2370124, 0)
+
+[node name="Muzzle" type="Marker3D" parent="." unique_id=557847255]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.306419, 0.15362321, 0)

@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://c05pswoxcs4cj"]
+
+[ext_resource type="PackedScene" uid="uid://t25mqormju3p" path="res://player.tscn" id="1_f3sb7"]
+[ext_resource type="Texture2D" uid="uid://dgr2v2s3dr2xx" path="res://TExture/asphalt.png" id="1_fj7yv"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tlwt5"]
+albedo_texture = ExtResource("1_fj7yv")
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[node name="CSGBox3D" type="CSGBox3D" unique_id=1677487009]
+transform = Transform3D(55.8255, 0, 0, 0, 1.6842543, 0, 0, 0, 55.791046, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_tlwt5")
+use_collision = true
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=780928885]
+transform = Transform3D(0.028119901, 0, 0, 0, -0.28130242, 0.888499, 0, -0.026824968, -0.0084928945, 0, 6.05, -0.1491922)
+light_energy = 6.267
+light_indirect_energy = 1.28
+shadow_enabled = true
+
+[node name="Player" parent="." unique_id=1125065443 instance=ExtResource("1_f3sb7")]
+transform = Transform3D(0.017912954, 0, 0, 0, 0.59373456, 0, 0, 0, 0.017924016, -0.025634168, 3.5495906, 0.03758738)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=426511643]
+transform = Transform3D(0.14534692, 0, 0, 0, 3.0641632, 0, 0, 0, 0.17553788, 0, 2.032821, 0)

@@ -1,0 +1,11 @@
+Model Information:
+* title:	Gun
+* source:	https://sketchfab.com/3d-models/gun-8530f957dae0409bbbaa4ffea0bd7efe
+* author:	NksXxX (https://sketchfab.com/NksXxX)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Gun" (https://sketchfab.com/3d-models/gun-8530f957dae0409bbbaa4ffea0bd7efe) by NksXxX (https://sketchfab.com/NksXxX) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

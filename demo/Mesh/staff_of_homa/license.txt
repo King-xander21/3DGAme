@@ -1,0 +1,11 @@
+Model Information:
+* title:	Staff Of Homa
+* source:	https://sketchfab.com/3d-models/staff-of-homa-a5dd230486624b75978e860e18f94893
+* author:	qqqq (https://sketchfab.com/Qep_Studio)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Staff Of Homa" (https://sketchfab.com/3d-models/staff-of-homa-a5dd230486624b75978e860e18f94893) by qqqq (https://sketchfab.com/Qep_Studio) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
